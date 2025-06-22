@@ -102,6 +102,10 @@
     font-weight: 500;
 }
 
+.hamburger{
+    display: none;
+}
+
 @media screen and (max-width: 769px) {
     .nav-elmnt{
         display: none;
