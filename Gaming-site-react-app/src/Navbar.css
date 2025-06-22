@@ -1,0 +1,133 @@
+/*
+    position properties go as follow
+    static is the normal state
+
+    relative is moving the object relative to a point of origin, we can 
+    choose this point by giving offsets like top: 50px;
+    
+    Absolute will be taken out of the flow of the document, meaning,
+    the document will ignore the object and stay in the position it is set in,
+    just like relative, it is positioned in a point of origin,
+
+    fixed will stay in position of the viewport, also can be offest using top
+    left,right, and bottom.
+
+    Sticky will stick to an edge of the view port when scrolling, important
+    for notifications or announcements until acknowledged.
+*/
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #282843;
+    color: white;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 80px;
+}
+
+.title {
+    font-size: 20px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/*#nav-elmnt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+} */
+
+/*#nav-elmnt li {
+    list-style: none;
+    padding: 2px 10px;
+    position: relative;
+}*/
+
+.nav-elmnt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.nav-elmnt li {
+    list-style: none;
+    padding: 2px 10px;
+    position: relative;
+    font-size: 20px;
+}
+
+.nav-elmnt li a{
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;  
+}
+
+.nav-elmnt li a:hover,
+.nav-elmnt li a:active{
+    color: rgb(211, 175, 43);
+}
+
+
+.Login-button{
+    right: 30px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+
+
+
+
+.mobile-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.mobile-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+@media screen and (max-width: 769px) {
+    .nav-elmnt{
+        display: none;
+    }
+
+    .mobile-menu {
+        display: flex;
+        flex-direction: column;
+        align-items:flex-start;
+        justify-content: flex-start;
+        position: fixed;
+        top: 70px;
+        left: 0;
+        width: 300px;
+        height: 100vh;
+        background-color: #282843;
+        box-shadow: rgba(0, 0, 0, 0.1);
+        padding: 40px 20px;
+        z-index: 99;
+    }
+    
+    .hamburger {
+        display: flex;
+        position: fixed;
+        left: 0;
+    }
+}
+
+
