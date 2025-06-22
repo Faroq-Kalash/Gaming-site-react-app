@@ -5,7 +5,7 @@ import Login from './Login.jsx'
 
 
 const Navbar = () => {
-    const [isOpen, setOpen] = useState(false);
+    const [hamburgerOpen, setHamburgerOpen] = useState(false);
 
     return(
         <header>
@@ -27,7 +27,7 @@ const Navbar = () => {
 
                 {/* Mobile Hamburger hidden on desktop*/}
                 <div className='hamburger'>
-                   <Hamburger toggled={isOpen} toggle={setOpen}/>
+                   <Hamburger toggled={hamburgerOpen} toggle={setHamburgerOpen} />
                 </div>
                 {/*<div className='Login-button'>*/}
                 <div className='Login-button'>
@@ -36,8 +36,8 @@ const Navbar = () => {
 
                 
                 {/* Mobile menu only shows when isOpen is true*/}
-                {isOpen && (
-                <div className='mobile-menu'>
+               
+                <div className={`mobile-menu ${hamburgerOpen ? 'open' : ''}`}>
                     <ul>
                     <li><a href = '#'>Home</a></li>
                     <li><a href = '#'>Marketplace</a></li>
@@ -50,7 +50,7 @@ const Navbar = () => {
                     </ul>
                 </div>
                
-                )}
+                
             </nav>
         </header>
     );
