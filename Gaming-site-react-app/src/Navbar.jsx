@@ -1,56 +1,55 @@
 import './Navbar.css'
 import {useState} from 'react'
 import {Fade as Hamburger} from 'hamburger-react'
-import Login from './Login.jsx'
+import { useNavigate } from 'react-router-dom'
+import avtr from './assets/avtr.png'
+
 
 
 const Navbar = () => {
     const [hamburgerOpen, setHamburgerOpen] = useState(false);
+    const navigate = useNavigate();
 
     return(
-        <header>
+        <header className='parent'>
             <nav className="navbar">
-               <h1 className='title'>The Foundry</h1>
+            <h1 className='title' id='title'>The Foundry</h1>
 
-         {/* Desktop Navigation (Hidden on mobile) */}
+             {/* Desktop Navigation (Hidden on mobile) */}
                 {/*<ul className="nav-links">*/}
                 <ul className='nav-elmnt'>
-                    <li><a href = '#'>Home</a></li>
-                    <li><a href = '#'>Marketplace</a></li>
-                    <li><a href = '#'>Discounts</a></li>
-                    <li><a href = '#'>Reviews</a></li>
-                    <li><a href = '#'>Spotlight</a></li>
-                    <li><a href = '#'>Hot Listings</a></li>
-                    <li><a href = '#'>The Brotherhood</a></li>
-                    <li><a href = '#'>News</a></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/Home')}>Home</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/Discounts')}>Discounts</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/Reviews')}>Reviews</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/Spotlight')}>Spotlight</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/HotListings')}>Hot Listings</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/Marketplace')}>Marketplace</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/TheBrotherhood')}>The Brotherhood</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/News')}>News</button></li>   
+                    <li><button className='nav-btn' onClick={() => navigate('/login')}><img src={avtr} className='login-img'></img></button></li>
                 </ul>
 
                 {/* Mobile Hamburger hidden on desktop*/}
                 <div className='hamburger'>
                    <Hamburger toggled={hamburgerOpen} toggle={setHamburgerOpen} />
                 </div>
-                {/*<div className='Login-button'>*/}
-                <div className='Login-button'>
-                    <Login/>
-                </div>
-
-                
+           
                 {/* Mobile menu only shows when isOpen is true*/}
-               
+
                 <div className={`mobile-menu ${hamburgerOpen ? 'open' : ''}`}>
                     <ul>
-                    <li><a href = '#'>Home</a></li>
-                    <li><a href = '#'>Marketplace</a></li>
-                    <li><a href = '#'>Discounts</a></li>
-                    <li><a href = '#'>Reviews</a></li>
-                    <li><a href = '#'>Spotlight</a></li>
-                    <li><a href = '#'>Hot Listings</a></li>
-                    <li><a href = '#'>The Brotherhood</a></li>
-                    <li><a href = '#'>News</a></li>   
+                    <li><button className='nav-btn' onClick={() => navigate('/Home')}>Home</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/Discounts')}>Discounts</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/Reviews')}>Reviews</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/Spotlight')}>Spotlight</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/HotListings')}>Hot Listings</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/Marketplace')}>Marketplace</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/TheBrotherhood')}>The Brotherhood</button></li>
+                    <li><button className='nav-btn' onClick={() => navigate('/News')}>News</button></li>   
+                    <li><button className='nav-btn' onClick={() => navigate('/login')}><img src={avtr} className='login-img'></img></button></li>  
                     </ul>
                 </div>
                
-                
             </nav>
         </header>
     );
