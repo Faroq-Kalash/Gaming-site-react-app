@@ -1,0 +1,130 @@
+.login-page{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+     background-position: center;   /* Center it nicely */
+    background-repeat: no-repeat;  /* No tiling */
+    background-size: cover;
+}
+
+.LogIn-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+    margin: auto;
+    margin-top: 25dvh;   
+    width: 50dvw; 
+    max-width: 500px;
+    min-width: 300px;
+
+    background: rgba(255, 255, 255, 0.0);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 1);
+    backdrop-filter: blur(100px);
+    -webkit-backdrop-filter: blur(100px);
+    border: 0.5px dotted rgba(241, 183, 23, 0.3);
+
+    padding: 5rem 0 5rem 0;
+    gap: 0.6rem;
+}
+
+.LogIn-container input{
+    display: flex;
+    flex-direction: column;
+    width: 15vw;
+    max-width: 160px;
+    border-radius: 0.5rem;
+    border: none;
+    padding: 0.3rem;
+    font-size: 0.9rem;
+    background-color: white;
+    color: black;
+}
+
+.user-box{
+    min-width: 140px;
+}
+
+.LogIn-container .x{
+    cursor: pointer;
+    color: white;
+    transition: 0.3s ease-in-out;
+    max-width: 65px;
+    background-color: transparent;
+}
+.x:hover{
+    color: yellow;
+    transition: 0.3s ease-in-out;
+}
+
+.forgot{
+    border-radius: 0.9rem;
+    border: none;
+    margin-top: 0.5rem;
+    width: 15vw;
+    max-width: 160px;
+    background: transparent;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s ease-in-out;
+}
+
+.forgot:hover{
+    color: yellow;
+    transition: 0.3s ease-in-out;
+}
+
+.checkbox{
+    display: flex;
+    align-items: center;
+    cursor: pointer;    
+    user-select: none;
+    gap: 0.5rem;
+}
+
+.checkbox span{
+    cursor: auto;
+    font-size: 0.8rem;
+}
+
+.checkbox{
+    border: none;
+    cursor: auto;
+    padding: 0.5rem;
+    max-width: 150px;
+}
+
+.checkbox input{
+    cursor: pointer;
+    display: flex;
+    width: 10dvw;
+    height: 10dvh;
+    max-height: 15px;
+    max-width: 15px;
+}
+
+.signUp button{
+    display: inline-flex;
+    border: none;
+    background: transparent;
+    padding-left: 0.6rem;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s ease-in-out;
+}
+
+.signUp button:hover{
+    color: yellow;
+    transition: 0.3s ease-in-out;
+}
+
+*{
+    font-family: "Orbitron";
+}

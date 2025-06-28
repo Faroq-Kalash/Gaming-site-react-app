@@ -1,0 +1,121 @@
+/*
+This is just a grid to help with centering*/
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  height: 100%;
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,0.5) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.5) 1px, transparent 1px);
+  background-size: 192px 192px;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+body{
+    overflow: hidden;
+}
+
+.page{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full viewport height */
+    width: 100vw;
+    position: relative;
+    background-position: center;   /* Center it nicely */
+    background-repeat: no-repeat;  /* No tiling */
+    background-size: cover;
+    overflow: auto;
+}
+
+.overlay{
+top: 0; left: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, 0.25); /* dark overlay */
+backdrop-filter: blur(0.0);}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.0);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 1);
+    backdrop-filter: blur(100px);
+    -webkit-backdrop-filter: blur(100px);
+    border: 0.5px dotted rgba(241, 183, 23, 0.3);
+
+    padding: 5rem 0rem 5rem 0rem;
+    width: 50dvw;
+    height: 25dvh;
+    max-width: 500px;
+
+    margin: auto;
+    margin-top: 23.9dvh;
+    position: relative;
+    z-index: 2;
+    gap: 0.9rem;
+}
+
+input::placeholder{
+    color: black;
+}
+
+.container input{
+    width: 30vw;
+    max-width: 170px;
+    padding: 0.25rem;
+    border: none;
+    border-radius: 2rem;
+    background: rgb(255, 255, 255);
+    font-size: 0.9rem;
+    color: black;
+}
+
+.container .submit{
+    cursor: pointer;
+    background-color: transparent;
+    color: white;
+    transition: 0.3s ease-in-out;
+    max-width: 70px;
+}
+
+.submit:hover{
+    color: yellow;
+    transition: 0.3s ease-in-out;
+}
+
+.password-error {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.error-inline{
+    background-color: rgba(255, 0, 0, 1);
+    position: absolute;
+    font-size: 0.9rem;
+    text-align: center;
+    white-space: nowrap;
+    left: 70%;
+    border-radius: 0.5rem;
+    padding: 0.3rem;
+    box-shadow: rgba(0, 0, 0, 0.25);
+    transition: opacity 0.5s ease;
+    opacity: 0;
+}
+
+.error-inline.visible{
+    opacity: 1;
+    background-color: rgba(255, 0, 0, 1);
+}
+

@@ -1,4 +1,5 @@
 import Navbar from './Navbar.jsx'
+
 import Footer from './Footer.jsx'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Login from './pages/Login'
@@ -10,6 +11,8 @@ import Reviews from './pages/Reviews.jsx'
 import HotListings from './pages/HotListings.jsx'
 import TheBrotherhood from './pages/TheBrotherhood.jsx'
 import News from './pages/News.jsx'
+import SignUp from './pages/SignUp.jsx';
+import Recovery from './pages/Recovery.jsx'
 
 function App() {
  
@@ -27,6 +30,8 @@ function App() {
       <Route path='/HotListings' element = {<HotListings />}></Route>
       <Route path='/TheBrotherhood' element = {<TheBrotherhood />}></Route>
       <Route path='/News' element = {<News />}></Route>
+      <Route path='/SignUp' element = {<SignUp />}></Route>
+      <Route path='/Recovery' element = {<Recovery />}></Route>
       </Routes>
       <Footer/>
       </Router>
